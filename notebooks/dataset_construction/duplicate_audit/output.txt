@@ -1,0 +1,29 @@
+rows 231,104  RDKit 2026.03.3
+[all columns but identifier] rows with >=1 copy: 3,438 in 1,657 groups
+[identical mzs+intensities] rows with >=1 copy: 5,809 in 2,726 groups
+   ... same SMILES: 4,009 rows / 1,929 groups
+   ... different SMILES: 1,800 rows / 797 groups
+   ... different InChIKey first block: 1,434 rows / 614 groups
+
+Different-SMILES groups by relation (all spectra):
+                   groups  rows  multi_fold_groups  test_fold_groups  same_precursor_mz_groups  same_ce_groups  median_peaks
+relation                                                                                                                    
+stereo_only           183   366                  0                 0                       141              81           9.0
+tautomer_only           3     6                  0                 0                         3               3          59.0
+isomer                368   788                  9                 3                       361             368          19.0
+different_formula     243   640                113                47                         0             233           1.0
+
+Same, spectra with >= 3 peaks only (1,189 rows / 567 groups):
+                   groups  rows  multi_fold_groups  test_fold_groups  same_precursor_mz_groups  same_ce_groups  median_peaks
+relation                                                                                                                    
+stereo_only           176   352                  0                 0                       134              79          10.0
+tautomer_only           3     6                  0                 0                         3               3          59.0
+isomer                353   755                  9                 3                       346             353          20.0
+different_formula      35    76                 15                 3                         0              35          30.0
+
+Identical-peak groups spanning >1 fold: 122 groups, 345 rows; fold combinations: {'test,train,val': 5, 'train,val': 72, 'test,train': 36, 'test,val': 9}
+   of which same SMILES: 0 groups
+
+CosineGreedy self-score on 1,929 same-SMILES duplicate spectra: == 1.0 for 880, np.isclose(.,1.0) for 1,929; min 0.9999999999999987
+
+wrote dup_audit/conflicting_smiles_groups.tsv and dup_audit/summary.json

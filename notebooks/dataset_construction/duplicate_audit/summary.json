@@ -1,0 +1,100 @@
+{
+ "rows": 231104,
+ "full_dup_rows": 3438,
+ "peak_dup_rows": 5809,
+ "peak_dup_groups": 2726,
+ "diff_smiles_rows": 1800,
+ "diff_smiles_groups": 797,
+ "by_relation": [
+  {
+   "relation": "stereo_only",
+   "groups": 183,
+   "rows": 366,
+   "multi_fold_groups": 0,
+   "test_fold_groups": 0,
+   "same_precursor_mz_groups": 141,
+   "same_ce_groups": 81,
+   "median_peaks": 9.0
+  },
+  {
+   "relation": "tautomer_only",
+   "groups": 3,
+   "rows": 6,
+   "multi_fold_groups": 0,
+   "test_fold_groups": 0,
+   "same_precursor_mz_groups": 3,
+   "same_ce_groups": 3,
+   "median_peaks": 59.0
+  },
+  {
+   "relation": "isomer",
+   "groups": 368,
+   "rows": 788,
+   "multi_fold_groups": 9,
+   "test_fold_groups": 3,
+   "same_precursor_mz_groups": 361,
+   "same_ce_groups": 368,
+   "median_peaks": 19.0
+  },
+  {
+   "relation": "different_formula",
+   "groups": 243,
+   "rows": 640,
+   "multi_fold_groups": 113,
+   "test_fold_groups": 47,
+   "same_precursor_mz_groups": 0,
+   "same_ce_groups": 233,
+   "median_peaks": 1.0
+  }
+ ],
+ "by_relation_min3peaks": [
+  {
+   "relation": "stereo_only",
+   "groups": 176,
+   "rows": 352,
+   "multi_fold_groups": 0,
+   "test_fold_groups": 0,
+   "same_precursor_mz_groups": 134,
+   "same_ce_groups": 79,
+   "median_peaks": 10.0
+  },
+  {
+   "relation": "tautomer_only",
+   "groups": 3,
+   "rows": 6,
+   "multi_fold_groups": 0,
+   "test_fold_groups": 0,
+   "same_precursor_mz_groups": 3,
+   "same_ce_groups": 3,
+   "median_peaks": 59.0
+  },
+  {
+   "relation": "isomer",
+   "groups": 353,
+   "rows": 755,
+   "multi_fold_groups": 9,
+   "test_fold_groups": 3,
+   "same_precursor_mz_groups": 346,
+   "same_ce_groups": 353,
+   "median_peaks": 20.0
+  },
+  {
+   "relation": "different_formula",
+   "groups": 35,
+   "rows": 76,
+   "multi_fold_groups": 15,
+   "test_fold_groups": 3,
+   "same_precursor_mz_groups": 0,
+   "same_ce_groups": 35,
+   "median_peaks": 30.0
+  }
+ ],
+ "multi_fold_groups": 122,
+ "multi_fold_rows": 345,
+ "fold_combinations": {
+  "test,train,val": 5,
+  "train,val": 72,
+  "test,train": 36,
+  "test,val": 9
+ }
+}
